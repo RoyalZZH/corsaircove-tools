@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.exe
+*.bin
+*.log
+*.zip
+.env
+.venv/
+fleet-atlas/data/
+player-max-dice/tools/
+player-max-dice/*.json
